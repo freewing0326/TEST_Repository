@@ -1,0 +1,3 @@
+ChatGPT - GitHub Integration Test
+Date: 2026-11-30 (KST)
+Purpose: Verify repository file creation through ChatGPT.
